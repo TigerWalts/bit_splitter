@@ -1,0 +1,12 @@
+name = "bit_splitter"
+version = "1.0.0"
+
+description = "Split BitArrays of any bit size with BitArray sequences of any bit size."
+licences = ["Apache-2.0"]
+repository = { type = "github", user = "TigerWalts", repo = "bit_splitter" }
+
+[dependencies]
+gleam_stdlib = ">= 0.44.0 and < 2.0.0"
+
+[dev-dependencies]
+gleeunit = ">= 1.0.0 and < 2.0.0"
