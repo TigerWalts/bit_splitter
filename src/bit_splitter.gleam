@@ -209,9 +209,9 @@ fn do_split_with_offset(
       case source {
         <<
           before:bits-size(at),
-          offset:bits-size(offset),
+          offsetbits:bits-size(offset),
           window:bits-size(match_size),
-          onset:bits-size(onset),
+          onsetbits:bits-size(onset),
           after:bits,
         >>
           if window == pattern
@@ -219,12 +219,12 @@ fn do_split_with_offset(
           case return {
             SpanBitstring -> #(
               before,
-              <<offset:bits, window:bits, onset:bits>>,
+              <<offsetbits:bits, window:bits, onsetbits:bits>>,
               after,
             )
 
-            SplitBitstring -> #(<<before:bits, offset:bits>>, window, <<
-              onset:bits,
+            SplitBitstring -> #(<<before:bits, offsetbits:bits>>, window, <<
+              onsetbits:bits,
               after:bits,
             >>)
           }
