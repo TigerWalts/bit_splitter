@@ -1,10 +1,10 @@
 # bit_splitter
 
-Split BitArrays of any bit size with BitArray sequences of any bit size.
+Split BitArrays of any bit size with BitArray sequences of any bit size. Uses pattern matching on a sliding window across the source bit array.
 
-Based on [splitter](https://hex.pm/packages/splitter) [![Hex Docs](https://img.shields.io/badge/hex-docs-ffaff3)](https://hexdocs.pm/splitter/) which you should use instead if you are dealing with utf8 strings
+Based on [splitter](https://hex.pm/packages/splitter) [![Hex Docs](https://img.shields.io/badge/hex-docs-ffaff3)](https://hexdocs.pm/splitter/) which you should use instead if you are dealing with utf8 strings. On the Erlang target it uses a BIF.
 
-Uses pattern matching on a sliding window across the source bit array.
+If your splits are not dynamic then you should write your own pattern matching splitter. The resulting pattern matching tree will be more efficient than this.
 
 <!-- 
 [![Package Version](https://img.shields.io/hexpm/v/bit_splitter)](https://hex.pm/packages/bit_splitter)
